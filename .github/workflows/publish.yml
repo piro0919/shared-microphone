@@ -19,7 +19,7 @@ jobs:
           version: 12.30.1
       - uses: actions/setup-node@v7
         with:
-          node-version: 26.15.0
+          node-version: 26.15.1
           cache: pnpm
           registry-url: https://registry.npmjs.org
       - run: pnpm install --frozen-lockfile
